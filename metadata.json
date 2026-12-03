@@ -1,0 +1,6 @@
+{
+  "name": "MET Campus Voice — College Complaint Portal",
+  "description": "Official campus complaint portal for MET Institute of Management, Nashik serving students, staff, security guards, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

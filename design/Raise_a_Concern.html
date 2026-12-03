@@ -1,0 +1,396 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raise a Concern — MET Campus Voice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33f267e9fbe9b6e2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#640023',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#881337',
+        'light-on-primary-container': '#FF93A6',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#003720',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005031',
+        'light-on-tertiary-container': '#7EC199',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FBDBDE',
+        'light-on-surface-variant': '#574144',
+        'light-outline': '#8A7174',
+        'light-outline-variant': '#DEBFC2',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB2BD',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2BD',
+        'dark-on-primary': '#670024',
+        'dark-primary-container': '#881337',
+        'dark-on-primary-container': '#FF93A6',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#91D5AC',
+        'dark-on-tertiary': '#003921',
+        'dark-tertiary-container': '#005031',
+        'dark-on-tertiary-container': '#7EC199',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#574144',
+        'dark-on-surface-variant': '#DEBFC2',
+        'dark-outline': '#A58A8D',
+        'dark-outline-variant': '#574144',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#AA304F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Recursive:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Task Flow Contextual Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-3xl mx-auto px-gutter-md md:px-page-margin py-4 flex items-center justify-between gap-4">
+        <a href="../complaint-board/ComplaintBoard.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Complaint Board</span>
+        </a>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MET NASHIK</span>
+      </div>
+    </header>
+
+    <!-- Main Focused Single-Column Form -->
+    <main class="flex-1 max-w-3xl w-full mx-auto px-gutter-md md:px-page-margin py-8 md:py-12 flex flex-col gap-8">
+
+      <div class="flex flex-col gap-2">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+          Raise a Campus Concern
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+          Provide only the essential campus details below. Avoid entering personal phone numbers, email addresses, or sensitive personal information.
+        </p>
+      </div>
+
+      <!-- Form Card -->
+      <form id="complaint-form" novalidate class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 md:p-8 flex flex-col gap-6">
+
+        <!-- Role Context -->
+        <fieldset class="flex flex-col gap-2">
+          <legend data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface mb-1">Your campus role</legend>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant bg-light-surface-container-low cursor-pointer hover:border-light-primary">
+              <input type="radio" name="role" value="Student" checked class="text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Student</span>
+            </label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant bg-light-surface-container-low cursor-pointer hover:border-light-primary">
+              <input type="radio" name="role" value="Staff" class="text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Staff</span>
+            </label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant bg-light-surface-container-low cursor-pointer hover:border-light-primary">
+              <input type="radio" name="role" value="Security Guard" class="text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Security Guard</span>
+            </label>
+          </div>
+          <p id="guard-note" class="hidden font-label text-label-sm text-light-secondary">
+            Using a shared duty terminal? Sign out once your confirmation reference appears.
+          </p>
+        </fieldset>
+
+        <!-- Category & Campus Location -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Category <span class="text-light-error">*</span></span>
+            <select id="category" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value>Select a category</option>
+              <option value="Campus Facilities">Campus Facilities</option>
+              <option value="Safety &amp; Security">Safety &amp; Security</option>
+              <option value="Academic Spaces">Academic Spaces</option>
+              <option value="Sanitation &amp; Utilities">Sanitation &amp; Utilities</option>
+              <option value="Parking &amp; Access">Parking &amp; Access</option>
+            </select>
+            <span id="category-error" role="alert" class="hidden font-label text-label-sm text-light-error">Select a complaint category.</span>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Campus location <span class="text-light-error">*</span></span>
+            <input id="location" type="text" maxlength="80" required placeholder="e.g., MBA Block B, 2nd Floor" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="location-error" role="alert" class="hidden font-label text-label-sm text-light-error">Specify the campus building or zone.</span>
+          </label>
+        </div>
+
+        <!-- Summary -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Concern summary <span class="text-light-error">*</span></span>
+            <span id="summary-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0 / 120</span>
+          </div>
+          <input id="summary" type="text" maxlength="120" required placeholder="Brief, clear headline of the issue" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          <span id="summary-error" role="alert" class="hidden font-label text-label-sm text-light-error">Enter a short summary (at least 8 characters).</span>
+        </label>
+
+        <!-- Details -->
+        <label class="flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Details <span class="text-light-error">*</span></span>
+            <span id="details-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0 / 600</span>
+          </div>
+          <textarea id="details" rows="4" maxlength="600" required placeholder="Describe what you observed and when it occurred." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          <span id="details-error" role="alert" class="hidden font-label text-label-sm text-light-error">Provide a brief description of the concern.</span>
+        </label>
+
+        <!-- Privacy & Duplicate Protection Note -->
+        <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex items-start gap-3">
+          <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">lock</span>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-pretty">
+            Visibility follows MET Nashik policy. Repeated clicks on submit will not create duplicate records.
+          </p>
+        </div>
+
+        <!-- Submit Row -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t border-light-outline-variant">
+          <a href="../complaint-board/ComplaintBoard.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Cancel</a>
+          <button id="submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Record Complaint</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Submission Confirmation Card (shown after valid save) -->
+      <section id="confirmation-card" class="hidden bg-light-surface-container-lowest border border-light-secondary rounded-md p-6 md:p-8 flex-col gap-5">
+        <div class="flex items-start gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Complaint recorded</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Your concern has been saved once and queued according to MET Nashik visibility policy.
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Reference ID</span>
+          <span id="confirm-ref" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">CMP-2026-0143</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="../complaint-board/ComplaintBoard.html" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg">Return to Complaint Board</span>
+          </a>
+          <button id="another-btn" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-lg hover:bg-light-surface-container">
+            <span data-design-text-token="label-lg">Record Another Concern</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-6">
+      <div class="max-w-3xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          MET Institute of Management, Bhujbal Knowledge City, Adgaon, Nashik
+        </p>
+        <a href="../landing/LandingPage.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Portal Home</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('complaint-form');
+      var confirmCard = document.getElementById('confirmation-card');
+      var submitBtn = document.getElementById('submit-btn');
+      var anotherBtn = document.getElementById('another-btn');
+      var summaryEl = document.getElementById('summary');
+      var detailsEl = document.getElementById('details');
+      var summaryCount = document.getElementById('summary-count');
+      var detailsCount = document.getElementById('details-count');
+      var guardNote = document.getElementById('guard-note');
+      var submitted = false;
+
+      document.querySelectorAll('input[name="role"]').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          if (radio.value === 'Security Guard' && radio.checked) {
+            guardNote.classList.remove('hidden');
+          } else {
+            guardNote.classList.add('hidden');
+          }
+        });
+      });
+
+      summaryEl.addEventListener('input', function () {
+        summaryCount.textContent = summaryEl.value.length + ' / 120';
+      });
+      detailsEl.addEventListener('input', function () {
+        detailsCount.textContent = detailsEl.value.length + ' / 600';
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (submitted) return;
+
+        var cat = document.getElementById('category');
+        var loc = document.getElementById('location');
+        var valid = true;
+
+        var checks = [
+          { el: cat, err: document.getElementById('category-error'), ok: cat.value.trim().length > 0 },
+          { el: loc, err: document.getElementById('location-error'), ok: loc.value.trim().length >= 2 },
+          { el: summaryEl, err: document.getElementById('summary-error'), ok: summaryEl.value.trim().length >= 8 },
+          { el: detailsEl, err: document.getElementById('details-error'), ok: detailsEl.value.trim().length >= 10 }
+        ];
+
+        checks.forEach(function (item) {
+          if (!item.ok) {
+            item.err.classList.remove('hidden');
+            item.el.setAttribute('aria-invalid', 'true');
+            valid = false;
+          } else {
+            item.err.classList.add('hidden');
+            item.el.removeAttribute('aria-invalid');
+          }
+        });
+
+        if (!valid) return;
+
+        var refId = 'CMP-2026-' + String(Math.floor(143 + Math.random() * 850)).padStart(4, '0');
+        var refEl = document.getElementById('confirm-ref');
+        if (refEl) refEl.textContent = refId;
+
+        try {
+          var existing = JSON.parse(sessionStorage.getItem('met_complaints') || '[]');
+          existing.unshift({
+            id: refId,
+            category: cat.value.trim(),
+            location: loc.value.trim(),
+            summary: summaryEl.value.trim(),
+            details: detailsEl.value.trim(),
+            time: '03 Dec 2026, Just now IST'
+          });
+          sessionStorage.setItem('met_complaints', JSON.stringify(existing));
+        } catch (err) {}
+
+        submitted = true;
+        submitBtn.disabled = true;
+        form.classList.add('hidden');
+        confirmCard.classList.remove('hidden');
+        confirmCard.classList.add('flex');
+      });
+
+      anotherBtn.addEventListener('click', function () {
+        submitted = false;
+        submitBtn.disabled = false;
+        form.reset();
+        summaryCount.textContent = '0 / 120';
+        detailsCount.textContent = '0 / 600';
+        confirmCard.classList.add('hidden');
+        confirmCard.classList.remove('flex');
+        form.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

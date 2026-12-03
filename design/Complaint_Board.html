@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint Board — MET Campus Voice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33f267e9fbe9b6e2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#640023',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#881337',
+        'light-on-primary-container': '#FF93A6',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#003720',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005031',
+        'light-on-tertiary-container': '#7EC199',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FBDBDE',
+        'light-on-surface-variant': '#574144',
+        'light-outline': '#8A7174',
+        'light-outline-variant': '#DEBFC2',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB2BD',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2BD',
+        'dark-on-primary': '#670024',
+        'dark-primary-container': '#881337',
+        'dark-on-primary-container': '#FF93A6',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#91D5AC',
+        'dark-on-tertiary': '#003921',
+        'dark-tertiary-container': '#005031',
+        'dark-on-tertiary-container': '#7EC199',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#574144',
+        'dark-on-surface-variant': '#DEBFC2',
+        'dark-outline': '#A58A8D',
+        'dark-outline-variant': '#574144',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#AA304F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Recursive:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation -->
+    <header class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-4 flex items-center justify-between gap-3">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-3 min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">MET Campus Voice</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">MET Institute of Management, Nashik</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant sm:hidden">MET Nashik</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6 shrink-0">
+          <a href="../landing/LandingPage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="ComplaintBoard.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-0.5">
+            <span data-design-text-token="label-lg">Complaint Board</span>
+          </a>
+          <a href="../my-complaints/MyComplaints.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">My Complaints</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Admin</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../submit-complaint/SubmitComplaint.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 px-3.5 sm:px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">Raise a Concern</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-page-margin py-8 md:py-12 flex flex-col gap-8">
+
+      <!-- Page Header & Visibility Scope -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-light-outline-variant pb-6">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">visibility</span>
+              <span data-design-text-token="label-sm">Permitted Audience: Campus Community</span>
+            </span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Campus Complaint Board
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            Showing complaint records approved for your campus role. Restricted or unmoderated records are excluded.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Visible records:</span>
+          <span id="record-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface font-mono text-mono-sm tabular-nums">
+            <span data-design-text-token="mono-sm">5</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <section aria-label="Filter complaints" class="flex flex-col gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+          <!-- Search input -->
+          <div class="md:col-span-5">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Search records</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-light-outline text-title-md pointer-events-none" aria-hidden="true">search</span>
+                <input id="search-input" type="search" placeholder="Keyword, building, or reference ID" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+          </div>
+
+          <!-- Category filter pills -->
+          <div class="md:col-span-7 flex flex-wrap items-center gap-2" role="group" aria-label="Filter by category">
+            <button type="button" data-category="all" class="filter-chip px-3.5 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">All Categories</button>
+            <button type="button" data-category="Campus Facilities" class="filter-chip px-3.5 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change">Campus Facilities</button>
+            <button type="button" data-category="Safety &amp; Security" class="filter-chip px-3.5 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change">Safety &amp; Security</button>
+            <button type="button" data-category="Academic Spaces" class="filter-chip px-3.5 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change">Academic Spaces</button>
+            <button type="button" data-category="Sanitation &amp; Utilities" class="filter-chip px-3.5 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change">Sanitation &amp; Utilities</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Complaint Records List -->
+      <section aria-label="Complaint records" id="complaints-list" class="grid grid-cols-1 gap-4">
+
+        <!-- Record 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Campus Facilities" class="complaint-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+          <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <div class="flex items-center gap-2">
+                <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Recently recorded" class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0"></span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Water cooler low pressure on MBA Block B, 2nd Floor</h2>
+              </div>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">CMP-2026-0142 · 03 Dec 2026, 09:40 AM IST · MBA Block B</p>
+            </div>
+            <span data-design-text-token="label-sm" class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">Campus Facilities</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            The drinking water dispenser outside Seminar Hall 204 has noticeably reduced flow since yesterday afternoon and appears to need filter servicing.
+          </p>
+        </article>
+
+        <!-- Record 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Safety &amp; Security" class="complaint-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+          <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Pathway floodlight flickering near North Parking Gate</h2>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">CMP-2026-0139 · 02 Dec 2026, 07:15 PM IST · North Gate</p>
+            </div>
+            <span data-design-text-token="label-sm" class="self-start px-3 py-1 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm shrink-0">Safety &amp; Security</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            Pole #4 along the two-wheeler exit lane intermittently switches off after 6:30 PM, reducing visibility for evening departures and gate duty checks.
+          </p>
+        </article>
+
+        <!-- Record 3 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Academic Spaces" class="complaint-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+          <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Projector HDMI port loose in Lecture Room 108</h2>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">CMP-2026-0136 · 02 Dec 2026, 11:20 AM IST · Academic Wing</p>
+            </div>
+            <span data-design-text-token="label-sm" class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">Academic Spaces</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            Lectern wall-plate HDMI connector drops signal intermittently during morning sessions when laptops are connected.
+          </p>
+        </article>
+
+        <!-- Record 4 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Sanitation &amp; Utilities" class="complaint-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+          <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Restroom hand-dryer unresponsive on Ground Floor East</h2>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">CMP-2026-0131 · 01 Dec 2026, 03:05 PM IST · Main Building</p>
+            </div>
+            <span data-design-text-token="label-sm" class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">Sanitation &amp; Utilities</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            Sensor on the wall-mounted dryer in the ground-floor east washroom does not trigger; paper towel dispenser nearby is also empty.
+          </p>
+        </article>
+
+        <!-- Record 5 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Campus Facilities" class="complaint-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+          <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">Library reading room AC vent rattling</h2>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">CMP-2026-0127 · 30 Nov 2026, 01:45 PM IST · Central Library</p>
+            </div>
+            <span data-design-text-token="label-sm" class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">Campus Facilities</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            Ceiling diffuser above the quiet study tables produces a steady metallic vibration when cooling runs at full fan speed.
+          </p>
+        </article>
+
+      </section>
+
+      <!-- Neutral Empty State (hidden unless filter yields 0) -->
+      <section id="empty-state" class="hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-10 text-center flex-col items-center gap-3">
+        <span class="material-symbols-outlined text-headline-lg text-light-outline" aria-hidden="true">inbox</span>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">No matching complaints visible</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md mx-auto">
+          No permitted records match your current search or category filter. Clear your filters to view all available complaints.
+        </p>
+        <button id="clear-filters-btn" type="button" class="mt-2 inline-flex items-center gap-2 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-lg hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg">Clear Filters</span>
+        </button>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-6">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          MET Institute of Management, Bhujbal Knowledge City, Adgaon, Nashik
+        </p>
+        <div class="flex items-center gap-5">
+          <a href="../landing/LandingPage.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Home</a>
+          <a href="../submit-complaint/SubmitComplaint.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Raise a Concern</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var listEl = document.getElementById('complaints-list');
+      try {
+        var saved = JSON.parse(sessionStorage.getItem('met_complaints') || '[]');
+        saved.slice().reverse().forEach(function (item) {
+          var article = document.createElement('article');
+          article.setAttribute('data-component-id', 'card-elevated');
+          article.setAttribute('data-component-type', 'card');
+          article.setAttribute('data-component-variant', 'elevated');
+          article.setAttribute('data-category', item.category);
+          article.className = 'complaint-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3';
+          article.innerHTML =
+            '<header class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">' +
+              '<div class="flex flex-col gap-1">' +
+                '<div class="flex items-center gap-2">' +
+                  '<span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Recently recorded" class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0"></span>' +
+                  '<h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance"></h2>' +
+                '</div>' +
+                '<p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums"></p>' +
+              '</div>' +
+              '<span data-design-text-token="label-sm" class="self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0"></span>' +
+            '</header>' +
+            '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty"></p>';
+          article.querySelector('h2').textContent = item.summary;
+          article.querySelector('p.font-mono').textContent = item.id + ' · ' + item.time + ' · ' + item.location;
+          article.querySelector('span.rounded-full').textContent = item.category;
+          article.querySelector('p.font-body').textContent = item.details;
+          listEl.insertBefore(article, listEl.firstChild);
+        });
+      } catch (err) {}
+
+      var activeCategory = 'all';
+      var searchInput = document.getElementById('search-input');
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.complaint-card');
+      var emptyState = document.getElementById('empty-state');
+      var countBadge = document.querySelector('#record-count span');
+      var clearBtn = document.getElementById('clear-filters-btn');
+
+      function applyFilters() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var text = card.textContent.toLowerCase();
+          var matchesCat = activeCategory === 'all' || cat === activeCategory;
+          var matchesQuery = !query || text.indexOf(query) !== -1;
+
+          if (matchesCat && matchesQuery) {
+            card.classList.remove('hidden');
+            visible++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        countBadge.textContent = String(visible);
+        if (visible === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCategory = chip.getAttribute('data-category');
+          chips.forEach(function (c) {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          });
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+          chip.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+      clearBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        chips[0].click();
+      });
+    })();
+  </script>
+
+
+</body></html>
