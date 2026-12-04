@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
+import { getEnvConfig } from '../config/env.ts';
 import { formatIST, generateCorrelationId } from '../lib/security.ts';
 
 export { formatIST };
@@ -10,17 +11,20 @@ export type UserRole = 'student' | 'staff' | 'security_guard' | 'admin';
 export type UserStatus = 'active' | 'disabled';
 export type ModerationStatus = 'pending' | 'approved' | 'hidden';
 
-const dataDir = path.resolve(process.cwd(), 'data');
-if (!fs.existsSync(dataDir)) {
-  fs.mkdirSync(dataDir, { recursive: true });
+const { dbPath } = getEnvConfig();
+if (dbPath !== ':memory:') {
+  const dir = path.dirname(dbPath);
+  if (!fs.existsSync(dir)) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
 }
 
-const dbPath = path.resolve(dataDir, 'met_campus_voice.db');
 export const db = new DatabaseSync(dbPath);
 
 db.exec(`
   PRAGMA journal_mode = WAL;
   PRAGMA foreign_keys = ON;
+  PRAGMA busy_timeout = 5000;
 
   CREATE TABLE IF NOT EXISTS tenants (
     tenant_id TEXT PRIMARY KEY,
@@ -143,17 +147,32 @@ db.exec(`
   CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(tenant_id, user_id);
 `);
 
+export function runInTransaction<T>(fn: () => T): T {
+  db.exec('BEGIN IMMEDIATE');
+  try {
+    const result = fn();
+    db.exec('COMMIT');
+    return result;
+  } catch (err) {
+    try {
+      db.exec('ROLLBACK');
+    } catch {
+      // Ignore rollback failure if transaction was already closed
+    }
+    throw err;
+  }
+}
+
 function seedInitialData() {
   const existingTenant = db.prepare('SELECT tenant_id FROM tenants WHERE tenant_id = ?').get(TENANT_ID);
   if (existingTenant) {
     return;
   }
 
-  const nowMs = Date.UTC(2026, 11, 3, 4, 15, 0); // 03 Dec 2026, 09:45 AM IST
+  const nowMs = Date.UTC(2026, 11, 3, 4, 15, 0);
   const nowStr = formatIST(nowMs);
 
-  db.exec('BEGIN');
-  try {
+  runInTransaction(() => {
     db.prepare(`
       INSERT INTO tenants (tenant_id, name, location, status, plan_reference, created_at)
       VALUES (?, ?, ?, 'active', 'pilot_free', ?)
@@ -184,7 +203,6 @@ function seedInitialData() {
       insertCat.run(TENANT_ID, cat);
     }
 
-    // Seed institutional accounts with NULL passwords (requires first-run admin claim / user activation; zero hardcoded secrets)
     const insertUser = db.prepare(`
       INSERT INTO users (tenant_id, campus_id, email, role, status, password_hash, password_salt, created_at)
       VALUES (?, ?, ?, ?, ?, NULL, NULL, ?)
@@ -348,12 +366,7 @@ function seedInitialData() {
       '02 Dec 2026, 06:10 PM IST',
       Date.UTC(2026, 11, 2, 12, 40, 0)
     );
-
-    db.exec('COMMIT');
-  } catch (err) {
-    db.exec('ROLLBACK');
-    throw err;
-  }
+  });
 }
 
 seedInitialData();

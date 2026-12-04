@@ -1,0 +1,21 @@
+# SECURITY
+
+- **Authentication**: Bearer opaque 32-byte tokens (`crypto.randomBytes(32)`) stored only as `SHA-256` hashes in `sessions`. Client keeps token in memory only.
+- **Password Hashing**: `crypto.scryptSync` (64-byte derived key) with unique 16-byte random salt per user; comparison via `crypto.timingSafeEqual`. `ADMIN_PASSCODE` env override compared via SHA-256 + `crypto.timingSafeEqual`.
+- **Authorization**:
+  - `requireAuth` validates token hash, tenant match, session expiration, inactivity timeout, and `user.status === 'active'`.
+  - `requireAdmin` verifies `authUser.role === 'admin'` server-side and records `ACCESS_DENIED` audit events on violation.
+  - Object-level / tenant-level isolation: all queries scope by server-resolved `tenantId`; `/api/complaints/mine` scopes by `creator_id = req.authUser.id`.
+- **Rate Limiting**: In-memory bounded sliding/fixed-window rate limiter on `/api/auth/login`, `/api/auth/register`, `/api/auth/setup-admin`, `/api/auth/recover`, `/api/auth/reset-password`, and `POST /api/complaints`, returning `429` + `Retry-After`.
+- **Security Headers & CORS**:
+  - `app.disable('x-powered-by')`
+  - `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(), geolocation=()`
+  - `Cache-Control: no-store` and `Content-Security-Policy: default-src 'none'; frame-ancestors 'none'` on `/api/*` responses
+  - `Strict-Transport-Security` in production
+  - Configurable `CORS_ORIGIN` allowlist (same-origin by default) and `TRUST_PROXY` (defaults to `loopback` to prevent `X-Forwarded-For` rate-limit spoofing)
+- **Input & Injection Protection**:
+  - Strict JSON payload limit (`64kb`), control-character stripping (`sanitizeText`), login password length cap (`<=128` before `scryptSync`), escaped SQL `LIKE` wildcards, and parameterized SQLite statements exclusively (zero string-interpolated user values).
+  - React renders user text safely; backend stores raw sanitized text without executing scripts.
+- **Secrets & Privacy**:
+  - Never log or return `password`, `password_hash`, `password_salt`, `token`, `token_hash`, `ADMIN_PASSCODE`, or `GEMINI_API_KEY`.
+  - `.env` is gitignored; `.env.example` holds keys only.
